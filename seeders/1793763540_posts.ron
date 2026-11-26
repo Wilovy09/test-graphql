@@ -1,0 +1,9 @@
+{
+	#[repeat = 100]
+	posts: {
+		"id": "{fake(UUIDV4)}",
+		"author_id": "92f56c60-6a4d-120c-ad5f-0600be910b2e",
+		"title": "{fake(WORD)}-{fake(WORD)}",
+		"content": "{fake(WORD)}-{fake(WORD)}-{fake(WORD)}-{fake(WORD)}",
+	},
+}

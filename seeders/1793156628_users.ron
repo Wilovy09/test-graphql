@@ -1,0 +1,7 @@
+{
+	#[repeat = 100]
+	users: {
+		"id": "{fake(UUIDV4)}",
+		"name": "{fake(FIRST_NAME)}",
+	},
+}
